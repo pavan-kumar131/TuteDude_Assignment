@@ -1,0 +1,11 @@
+--2026-12-29 13:50:04--  https://raw.githubusercontent.com/iam-veeramalla/go-web-app-devops/refs/heads/main/README-DevOps.md
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 2606:50c0:8003::154, 2606:50c0:8000::154, 2606:50c0:8002::154, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|2606:50c0:8003::154|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 3165 (3.1K) [text/plain]
+Saving to: ‘README-DevOps.md’
+
+     0K ...                                                   100% 28.7M=0s
+
+2026-12-29 13:50:04 (28.7 MB/s) - ‘README-DevOps.md’ saved [3165/3165]
+
